@@ -1,0 +1,32 @@
+class MenuItem:
+    """This class represents a single menu item"""
+
+    def __init__(self, item_id, name, price):
+        self.item_id = item_id
+        self.name = name
+        self.price = round(float(price), 2)
+
+    def __str__(self):
+        return f"{self.item_id} - {self.name} - ₹{self.price:.2f}"
+
+    def display_item(self):
+        print(f"Item ID: {self.item_id}")
+        print(f"Name: {self.name}")
+        print(f"Price: ₹{self.price:.2f}")
+
+    def update_price(self, new_price):
+        if new_price < 0:
+            print("Price cannot be negative.")
+            return
+        self.price = round(float(new_price), 2)
+        print("Price updated successfully.")
+
+    def get_price(self):
+        return self.price
+
+    def apply_discount(self, discount_percent):
+        if discount_percent < 0 or discount_percent > 100:
+            print("Discount must be between 0 and 100.")
+            return
+        self.price = round(self.price - (self.price * discount_percent / 100), 2)
+        print("Discount applied successfully.")
