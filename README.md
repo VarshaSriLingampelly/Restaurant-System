@@ -11,26 +11,41 @@ Generate final payable bills.
 
 # Features
 Add menu items.
+
 Display menu.
+
 Search menu items.
+
 Remove menu items.
+
 Take customer orders.
+
 View ordered items.
+
 Calculate total order amount.
+
 Generate bills with tax and discount calculations.
 
 # Installation
-Download the GitHub repository
-Open the downloaded file in VS Code
-Ensure Python 3 is installed
-Run the program using:python main.py
+1. Download the GitHub repository
+
+2. Open the downloaded file in VS Code
+
+3. Ensure Python 3 is installed
+
+4.Run the program using:python main.py
 
 # Project Files
 main.py – Starts the program
+
 menu_item.py – Contains the MenuItem class
+
 menu.py – Contains the Menu class
+
 order.py – Contains the Order class
+
 bill.py – Contains the Bill class
+
 restaurant.py – Controls the restaurant system
 
 # Classes Used
